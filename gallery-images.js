@@ -33,5 +33,16 @@ window.galleryImages = [
     { src: "images/WhatsApp Image 2026-12-17 at 12.04.57 PM (2).jpeg", alt: "Anniversary memory 31" },
     { src: "images/WhatsApp Image 2026-12-17 at 12.04.57 PM.jpeg", alt: "Anniversary memory 32" },
     { src: "images/WhatsApp Image 2026-12-17 at 12.04.58 PM (1).jpeg", alt: "Anniversary memory 33" },
-    { src: "images/WhatsApp Image 2026-12-17 at 12.04.58 PM.jpeg", alt: "Anniversary memory 34" }
+    { src: "images/WhatsApp Image 2026-12-17 at 12.04.58 PM.jpeg", alt: "Anniversary memory 34" },
+    { src: "images/WhatsApp Image 2026-12-18 at 10.39.34 AM (1).jpeg", alt: "Anniversary memory 35" },
+    { src: "images/WhatsApp Image 2026-12-18 at 10.39.34 AM (2).jpeg", alt: "Anniversary memory 36" },
+    { src: "images/WhatsApp Image 2026-12-18 at 10.39.34 AM (3).jpeg", alt: "Anniversary memory 37" },
+    { src: "images/WhatsApp Image 2026-12-18 at 10.39.34 AM (4).jpeg", alt: "Anniversary memory 38" },
+    { src: "images/WhatsApp Image 2026-12-18 at 10.39.34 AM.jpeg", alt: "Anniversary memory 39" },
+    { src: "images/WhatsApp Image 2026-12-18 at 10.39.35 AM (1).jpeg", alt: "Anniversary memory 40" },
+    { src: "images/WhatsApp Image 2026-12-18 at 10.39.35 AM (2).jpeg", alt: "Anniversary memory 41" },
+    { src: "images/WhatsApp Image 2026-12-18 at 10.39.35 AM (3).jpeg", alt: "Anniversary memory 42" },
+    { src: "images/WhatsApp Image 2026-12-18 at 10.39.35 AM (4).jpeg", alt: "Anniversary memory 43" },
+    { src: "images/WhatsApp Image 2026-12-18 at 10.39.35 AM (5).jpeg", alt: "Anniversary memory 44" },
+    { src: "images/WhatsApp Image 2026-12-18 at 10.39.35 AM.jpeg", alt: "Anniversary memory 45" }
 ];
